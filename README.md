@@ -1,6 +1,6 @@
 ### Hi, I'm Piyush
 
-B.Tech in **Artificial Intelligence & Data Science** at **National Institute of Technology, Delhi** (2024–2028) · Incoming/Former ML Engineer Intern at **Gahan AI Pvt. Ltd.**
+B.Tech in **Artificial Intelligence & Data Science** at **National Institute of Technology, Delhi** (2024–2028) · Former ML Engineer Intern at **Gahan AI Pvt. Ltd.**
 
 I build systems at the intersection of **Quantitative Finance**, **Computer Vision / Spatio-Temporal Deep Learning**, and **Production Full-Stack Engineering**.
 
