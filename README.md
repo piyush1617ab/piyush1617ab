@@ -36,5 +36,5 @@ I build systems at the intersection of **Quantitative Finance**, **Computer Visi
 ---
 
 ### Achievements
-- **Competitive Programming:** Solved `170+` LeetCode and `100+` Codeforces problems (Codeforces rating: `1188`) in `C++`.
+- **Competitive Programming:** Solved `170+` LeetCode and `100+` Codeforces problems (Codeforces rating: `1344`) in `C++`.
 - **Athletics:** 2nd Place, Malviya Sports Tournament (Lawn Tennis); Quarterfinalist, Inter-NIT Lawn Tennis Tournament.
